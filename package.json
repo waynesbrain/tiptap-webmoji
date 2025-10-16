@@ -1,0 +1,66 @@
+{
+  "name": "tiptap-webmoji",
+  "description": "webmoji extension for tiptap",
+  "version": "3.7.0",
+  "homepage": "https://github.com/waynesbrain/tiptap-webmoji",
+  "keywords": [
+    "emoji",
+    "tiptap",
+    "tiptap extension"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/waynesbrain/tiptap-webmoji"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "tsc -b && vite build",
+    "format": "prettier --write \"./src/**/*.{css,js,jsx,scss,ts,tsx}\"",
+    "lint": "eslint .",
+    "lint-ts": "tsc -b --noEmit --pretty",
+    "preview": "vite preview",
+    "start": "vite build --watch"
+  },
+  "peerDependencies": {
+    "@tiptap/core": "^3.7.0",
+    "@tiptap/pm": "^3.7.0",
+    "@tiptap/suggestion": "^3.7.0"
+  },
+  "dependencies": {
+    "emoji-regex": "^10.4.0",
+    "is-emoji-supported": "^0.0.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.30.1",
+    "@tiptap/core": "^3.7.0",
+    "@tiptap/pm": "^3.7.0",
+    "@tiptap/suggestion": "^3.7.0",
+    "@types/node": "^22",
+    "emoji-datasource": "^7.0.2",
+    "eslint": "^9.30.1",
+    "globals": "^16.3.0",
+    "json5": "^2.2.3",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.38.0",
+    "vite": "^7.1.5",
+    "vite-plugin-dts": "^4.5.4",
+    "webmoji": "^3.0.0"
+  },
+  "prettier": {
+    "trailingComma": "all",
+    "proseWrap": "always"
+  }
+}
